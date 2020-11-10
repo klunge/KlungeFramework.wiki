@@ -322,7 +322,7 @@ We’ll use the Klunge maven dependencies in the *pom.xml* for all our projects:
 # The Order Service Application
 Let’s start coding! We’ll write a order service application where we can manage order.
 
-![alt text](order_flow.png)
+![alt text](https://github.com/klunge/KlungeFramework/blob/master/demo-images/order_flow.png)
 
 ## Application: Spring Boot
 
