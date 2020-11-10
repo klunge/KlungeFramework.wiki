@@ -323,7 +323,7 @@ We’ll use the Klunge maven dependencies in the *pom.xml* for all our projects:
 # The Payment Service Application
 Let’s start coding! We’ll write a payment service application where we can manage payment.
 
-![alt text](payment_flow.png)
+![alt text](https://github.com/klunge/KlungeFramework/blob/master/demo-images/payment_flow.png)
 
 ## Application: Spring Boot
 
