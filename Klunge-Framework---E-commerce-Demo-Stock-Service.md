@@ -322,7 +322,7 @@ We’ll use the Klunge maven dependencies in the *pom.xml* for all our projects:
 # The Stock Service Application
 Let’s start coding! We’ll write a stock service application where we can manage stock.
 
-![alt text](stock_flow.png)
+![alt text](https://github.com/klunge/KlungeFramework/blob/master/demo-images/stock_flow.png)
 
 ## Application: Spring Boot
 
